@@ -292,7 +292,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
   <a class="btn-c" href="#contact">Contact</a>
 </div>
 <div class="hud hud-bl"><a class="down" href="#about" aria-label="Scroll down"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 14l7 7 7-7" /></svg></a><span>Web, mobile and AI, shipped every day: built to be used.</span></div>
-<div class="hud hud-br"><div><span class="dot"></span>Toronto · <span id="clock">--:--</span></div><div style="color:var(--dim)">1009 commits since June 2026</div></div>
+<div class="hud hud-br"><div><span class="dot"></span>Toronto · <span id="clock">--:--</span></div><div style="color:var(--dim)">1059 commits since June 2026</div></div>
 <i class="corner l"></i><i class="corner r"></i>
 <div class="tip" id="tip"></div>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -338,7 +338,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
 
 <!-- NUMBERS -->
 <section class="nums pad rv" style="padding-left:0;padding-right:0">
-  <div class="fade"><b data-count="1009">0</b><span>Commits since June 2026</span></div>
+  <div class="fade"><b data-count="1059">0</b><span>Commits since June 2026</span></div>
   <div class="fade"><b data-count="6">0</b><span>Live products &amp; sites</span></div>
   <div class="fade"><b data-count="5" data-suf=" wks">0</b><span>App, first commit → both stores</span></div>
   <div class="fade"><b data-count="115" data-suf="k">0</b><span>Pages indexed by Google, from 40k</span></div>
@@ -346,7 +346,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
 
 <!-- WORK -->
 <section class="work pad" id="work">
-  <div class="label fade"><span>Selected work · move onto a block to open it</span><span>(07)</span></div>
+  <div class="label fade"><span>Selected work · move onto a block to open it</span><span>(08)</span></div>
   <div class="rows" id="rows">
 
     <article class="wrow fade" data-k="ahaidea">
@@ -478,6 +478,25 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
           <div><a class="visit" href="https://seoultocanada.com" target="_blank" rel="noopener">Visit seoultocanada.com ↗</a></div>
         </div>
         <div class="wgal one"><div class="shot"><img src="img/full2-seoul.webp" alt="seoultocanada.com home page" loading="lazy" /></div></div>
+      </div></div>
+    </article>
+
+    <article class="wrow fade" data-k="catuber">
+      <button class="whead" type="button" aria-expanded="false"><span class="n">08</span><h3>Catuber.ca</h3><span class="sum">Korean-Canadian YouTubers, city by city.</span><span class="yr">2026 · live</span><span class="arr">+</span></button>
+      <div class="wbody"><div class="winner">
+        <div class="wtext">
+          <p>catuber.ca (YouTV News Canada): local news and life in Canada told by Korean-Canadian YouTubers, gathered by province, city and topic. A site of its own on its own domain, run from the same platform and back office as ahaidea.</p>
+          <ul>
+            <li><b>Ten provinces, their cities, nine topics:</b> a page for every place, the cities with the most videos ranked, a lead story with the newest beside it, and a grid that loads more in place.</li>
+            <li><b>Members send videos:</b> paste a YouTube link, and the title, description, channel and thumbnail come from the YouTube API; each one waits in a review queue before it goes live.</li>
+            <li><b>One click to three cities:</b> a video goes on to the Toronto, London or Seoul video sections, and an edit can update those copies too.</li>
+            <li><b>Rich-text descriptions</b> with an allow-list HTML sanitizer, so formatting stays and scripts don't.</li>
+            <li><b>Its own domain behind Cloudflare,</b> with sign-in shared with ahaidea accounts and a sitemap of every place and video.</li>
+          </ul>
+          <div class="wtags"><span>C#</span><span>ASP.NET</span><span>YouTube Data API</span><span>SQL Server</span><span>Cloudflare</span></div>
+          <div><a class="visit" href="https://catuber.ca" target="_blank" rel="noopener">Visit catuber.ca ↗</a></div>
+        </div>
+        <div class="wgal one"><div class="shot"><img src="img/full2-catuber.webp" alt="catuber.ca home page" loading="lazy" /></div></div>
       </div></div>
     </article>
 
@@ -759,7 +778,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
   });
 
   // ---- activity dots: real commit dates (dates and counts only)
-  const DAYS = {"2026-07-07":2,"2026-07-08":2,"2026-07-09":2,"2026-07-13":2,"2026-07-14":3,"2026-07-15":3,"2026-07-16":2,"2026-07-17":2,"2026-07-21":2,"2026-07-22":5,"2026-07-23":2,"2026-07-24":3,"2026-07-27":7,"2026-07-28":3,"2026-07-29":1,"2026-07-30":19,"2026-07-31":21,"2026-08-04":10,"2026-08-05":9,"2026-08-06":7,"2026-08-07":7,"2026-08-10":8,"2026-08-11":6,"2026-08-12":4,"2026-08-13":4,"2026-08-14":6,"2026-08-17":8,"2026-08-19":13,"2026-08-21":3,"2026-08-23":1,"2026-08-24":1,"2026-08-25":6,"2026-08-28":16,"2026-08-31":7,"2026-09-02":8,"2026-09-03":1,"2026-09-04":16,"2026-09-07":8,"2026-09-08":11,"2026-09-10":7,"2026-09-11":3,"2026-09-14":1,"2026-09-15":7,"2026-09-16":9,"2026-09-17":6,"2026-09-21":10,"2026-09-22":1,"2026-09-23":5,"2026-09-24":17,"2026-09-25":13,"2026-09-28":6,"2026-09-29":8,"2026-09-30":14,"2026-10-01":15,"2026-10-02":9,"2026-10-05":10,"2026-10-06":6,"2026-10-07":2,"2026-10-08":19,"2026-10-09":6,"2026-10-13":3,"2026-10-14":17,"2026-10-15":2,"2026-10-16":35,"2026-10-19":16,"2026-10-20":30,"2026-10-21":28,"2026-10-22":59,"2026-10-23":40,"2026-10-26":13,"2026-10-27":42,"2026-10-29":7,"2026-10-30":11,"2026-11-02":22,"2026-11-03":37,"2026-11-04":9,"2026-11-05":24,"2026-11-06":18,"2026-11-09":7,"2026-11-10":12,"2026-11-11":4,"2026-11-12":6,"2026-11-13":11,"2026-11-16":12,"2026-11-19":7,"2026-11-20":4,"2026-11-23":2,"2026-11-24":12,"2026-11-25":22,"2026-11-26":47,"2026-11-27":10,"2026-11-30":17,"2026-12-01":8};
+  const DAYS = {"2026-07-07":2,"2026-07-08":2,"2026-07-09":2,"2026-07-13":2,"2026-07-14":3,"2026-07-15":3,"2026-07-16":2,"2026-07-17":2,"2026-07-21":2,"2026-07-22":5,"2026-07-23":2,"2026-07-24":3,"2026-07-27":7,"2026-07-28":3,"2026-07-29":1,"2026-07-30":19,"2026-07-31":21,"2026-08-04":10,"2026-08-05":9,"2026-08-06":7,"2026-08-07":7,"2026-08-10":8,"2026-08-11":6,"2026-08-12":4,"2026-08-13":4,"2026-08-14":6,"2026-08-17":8,"2026-08-19":13,"2026-08-21":3,"2026-08-23":1,"2026-08-24":1,"2026-08-25":6,"2026-08-28":16,"2026-08-31":7,"2026-09-02":8,"2026-09-03":1,"2026-09-04":16,"2026-09-07":8,"2026-09-08":11,"2026-09-10":7,"2026-09-11":3,"2026-09-14":1,"2026-09-15":7,"2026-09-16":9,"2026-09-17":6,"2026-09-21":10,"2026-09-22":1,"2026-09-23":5,"2026-09-24":17,"2026-09-25":13,"2026-09-28":6,"2026-09-29":8,"2026-09-30":14,"2026-10-01":15,"2026-10-02":9,"2026-10-05":10,"2026-10-06":6,"2026-10-07":2,"2026-10-08":19,"2026-10-09":6,"2026-10-13":3,"2026-10-14":17,"2026-10-15":2,"2026-10-16":35,"2026-10-19":16,"2026-10-20":30,"2026-10-21":28,"2026-10-22":59,"2026-10-23":40,"2026-10-26":13,"2026-10-27":42,"2026-10-29":7,"2026-10-30":11,"2026-11-02":22,"2026-11-03":37,"2026-11-04":9,"2026-11-05":24,"2026-11-06":18,"2026-11-09":7,"2026-11-10":12,"2026-11-11":4,"2026-11-12":6,"2026-11-13":11,"2026-11-16":12,"2026-11-19":7,"2026-11-20":4,"2026-11-23":2,"2026-11-24":12,"2026-11-25":22,"2026-11-26":53,"2026-11-27":10,"2026-11-30":17,"2026-12-01":11,"2026-12-03":3,"2026-12-04":1,"2026-12-07":27,"2026-12-08":10};
   const heat = $('#heat'), start = new Date(2026, 6, 1), end = new Date(Object.keys(DAYS).sort().pop() + 'T00:00');
   start.setDate(start.getDate() - ((start.getDay() + 6) % 7));
   const key = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
@@ -787,7 +806,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
   heat.addEventListener('mousemove', e => { const c = e.target.closest('.c:not(.x)'); if (!c) { tip.style.opacity = 0; return; } tip.textContent = c.dataset.t; const r = c.getBoundingClientRect(); tip.style.left = r.left + r.width / 2 + 'px'; tip.style.top = r.top + 'px'; tip.style.opacity = 1; });
   heat.addEventListener('mouseleave', () => tip.style.opacity = 0);
 
-  // ---- the dust: thousands of points that settle into "1009", scatter from the mouse, drift away on scroll.
+  // ---- the dust: thousands of points that settle into "1059", scatter from the mouse, drift away on scroll.
   // Plain WebGL (no library): positions on the CPU, one draw call of round, softly glowing points.
   const cv = $('#dust'), hero = $('.hero');
   const gl = cv.getContext('webgl', { antialias: false, alpha: true, premultipliedAlpha: false });
@@ -803,7 +822,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
 
   let W = 0, H = 0, N = 0, pos, vel, tgt, attr, mx = -1e4, my = -1e4, scrollK = 0, running = false, visible = true;
   function targets() {
-    // the text "1009" drawn on a small canvas, then sampled: where it is ink, a point lives
+    // the text "1059" drawn on a small canvas, then sampled: where it is ink, a point lives
     const c = document.createElement('canvas'), x = c.getContext('2d');
     c.width = W; c.height = H;
     // the number sits in the free space under the name row (#meta), never over it, on any screen height
@@ -813,7 +832,7 @@ body.past .hud-bl, body.past .hud-br, body.past .corner { opacity: 0; pointer-ev
     x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
     let size = Math.min(W * (W < 700 ? .5 : .32), 600);
     x.font = '400 ' + size + 'px "Instrument Serif", serif';
-    const NUM = '1009';
+    const NUM = '1059';
     let m = x.measureText(NUM), gh = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
     if (gh > room) { size *= room / gh; x.font = '400 ' + size + 'px "Instrument Serif", serif'; m = x.measureText(NUM); gh = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent; }
     // four digits: never wider than 90% of the screen
